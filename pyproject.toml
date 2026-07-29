@@ -1,0 +1,13 @@
+[project]
+name="git-repo-analyzer"
+version="v1.0.0"
+description="A simple cli tool for git repo analysis"
+
+
+[project.scripts]
+git-analyzer="git_analyzer.cli:app"
+
+[build-system]
+requires=["setuptools>=68"]
+build-backed="setuptools.build_meta"
+
