@@ -1,0 +1,2 @@
+[console_scripts]
+git-analyzer = git_analyzer.cli:analyze

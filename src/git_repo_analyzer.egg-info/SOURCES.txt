@@ -1,0 +1,9 @@
+pyproject.toml
+src/git-analyzer/__init__.py
+src/git-analyzer/cli.py
+src/git-analyzer/core.py
+src/git_repo_analyzer.egg-info/PKG-INFO
+src/git_repo_analyzer.egg-info/SOURCES.txt
+src/git_repo_analyzer.egg-info/dependency_links.txt
+src/git_repo_analyzer.egg-info/entry_points.txt
+src/git_repo_analyzer.egg-info/top_level.txt

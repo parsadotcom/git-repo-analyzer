@@ -5,7 +5,7 @@ description="A simple cli tool for git repo analysis"
 
 
 [project.scripts]
-git-analyzer="git_analyzer.cli:app"
+git-analyzer="git_analyzer.cli:analyze"
 
 [build-system]
 requires=["setuptools>=68"]

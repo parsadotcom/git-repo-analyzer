@@ -1,0 +1,4 @@
+Metadata-Version: 2.4
+Name: git-repo-analyzer
+Version: 1.0.0
+Summary: A simple cli tool for git repo analysis
